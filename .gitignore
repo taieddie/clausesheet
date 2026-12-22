@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+prospects_30.csv
+concierge_fill.py
+PLAYBOOK_FIRST_CUSTOMER.md
+deploy.sh
